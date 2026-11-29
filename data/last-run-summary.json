@@ -1,19 +1,7 @@
 {
-  "run_at": "2026-11-28T17:38:51.569Z",
-  "new_count": 1,
-  "newListings": [
-    {
-      "title": "Maison de plain-pied en pierre avec patio intime et local commercial",
-      "price": 270000,
-      "city": "ROMANS SUR ISERE",
-      "surface": 172,
-      "land_surface": null,
-      "rooms": null,
-      "description_summary": "Maison de plain-pied en pierre avec patio intime et local commercial",
-      "source": "llm:groq",
-      "site": "espacesatypiques"
-    }
-  ],
+  "run_at": "2026-11-29T09:48:56.702Z",
+  "new_count": 0,
+  "newListings": [],
   "errors": [
     "[pap] fetch échoué: HTTP 403",
     "[seloger] fetch échoué: HTTP 403"
