@@ -1,9 +1,12 @@
 {
-  "run_at": "2026-12-02T08:57:33.828Z",
+  "run_at": "2026-12-03T11:35:38.699Z",
   "new_count": 0,
   "newListings": [],
   "errors": [
     "[pap] fetch échoué: fetch failed",
-    "[seloger] fetch échoué: HTTP 403"
+    "[seloger] fetch échoué: fetch failed",
+    "[logicimmo] fetch échoué: fetch failed",
+    "[espacesatypiques] fetch échoué: fetch failed",
+    "[paruvendu] fetch échoué: fetch failed"
   ]
 }
