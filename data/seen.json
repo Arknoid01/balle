@@ -238,5 +238,17 @@
     "source": "llm:groq",
     "site": "espacesatypiques",
     "first_seen": "2026-11-28T17:38:51.568Z"
+  },
+  "Parenthèse confidentielle avec véranda et courette en hyper-centre – Nantes Copernic-279000-NANTES": {
+    "title": "Parenthèse confidentielle avec véranda et courette en hyper-centre – Nantes Copernic",
+    "price": 279000,
+    "city": "NANTES",
+    "surface": 62.75,
+    "land_surface": null,
+    "rooms": null,
+    "description_summary": "Parenthèse confidentielle avec véranda et courette en hyper-centre – Nantes Copernic",
+    "source": "llm:groq",
+    "site": "espacesatypiques",
+    "first_seen": "2026-12-12T11:33:27.893Z"
   }
 }

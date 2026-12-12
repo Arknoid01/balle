@@ -1,7 +1,19 @@
 {
-  "run_at": "2026-12-11T13:56:14.095Z",
-  "new_count": 0,
-  "newListings": [],
+  "run_at": "2026-12-12T11:33:27.894Z",
+  "new_count": 1,
+  "newListings": [
+    {
+      "title": "Parenthèse confidentielle avec véranda et courette en hyper-centre – Nantes Copernic",
+      "price": 279000,
+      "city": "NANTES",
+      "surface": 62.75,
+      "land_surface": null,
+      "rooms": null,
+      "description_summary": "Parenthèse confidentielle avec véranda et courette en hyper-centre – Nantes Copernic",
+      "source": "llm:groq",
+      "site": "espacesatypiques"
+    }
+  ],
   "errors": [
     "[pap] fetch échoué: HTTP 403",
     "[seloger] fetch échoué: HTTP 403"
