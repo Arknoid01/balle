@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-27T12:37:25.310Z",
+  "run_at": "2026-12-28T07:53:59.841Z",
   "new_count": 0,
   "newListings": [],
   "errors": [
-    "[pap] fetch échoué: fetch failed",
-    "[seloger] fetch échoué: fetch failed"
+    "[pap] fetch échoué: HTTP 403",
+    "[seloger] fetch échoué: HTTP 403"
   ]
 }
